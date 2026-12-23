@@ -82,7 +82,7 @@ Testy karty: `tests/server.mjs` volá `startServer`, `playwright.config.ts` vol�
 
 1. Změna v kitu, test, úprava spec kitu (`CURRENT_SPEC.md` v `ha-config/kit/`) a tohoto README (společné pravidlo patří sem, ne do karty).
 2. `npm test` (typy, jednotkové testy, testy ovládacích prvků v prohlížeči).
-3. Commit a push na `main`.
+3. Commit ve větvi, do `main` squash merge.
 4. V každé kartě `npm install git+https://github.com/michal-madle/ha-dashboard-kit.git#<commit>`, kontrola `resolved` v `package-lock.json` (`git+https`), `npm test`, commit. Zpětně nekompatibilní změna zvyšuje MAJOR a všechny karty se přepíšou v témže kole.
 
 Kit se nikdy neupravuje v `node_modules` karty.
